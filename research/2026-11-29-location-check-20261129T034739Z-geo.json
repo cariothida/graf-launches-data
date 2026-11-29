@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "runId": "20261129T034739Z-geo",
   "startedAt": "2026-11-29T03:43:34+00:00",
-  "recordedAt": "2026-11-29T03:48:07.956Z",
+  "recordedAt": "2026-11-29T03:48:42.929Z",
   "checkedOn": "2026-11-29",
   "inputs": {
     "launches.json": {
@@ -10,48 +10,48 @@
       "ref": "main",
       "commitSha": "1f16dd903caea792788b5babb6aa7edfed6bcad0",
       "blobSha": "713fc3dbbf89ba2a92b6a767ea629ba676a694cb",
-      "readAt": "2026-11-29T03:43:40Z",
-      "pinnedRereadAt": "2026-11-29T03:47:05Z",
+      "readAt": "2026-11-29T03:48:41.706Z",
       "prewrite": {
         "sha": "713fc3dbbf89ba2a92b6a767ea629ba676a694cb",
         "readAt": "2026-11-29T03:47:40.649Z"
-      }
+      },
+      "readAtNote": "Exact completion time of final full-content reread; initial acquisition occurred earlier in run."
     },
     "radar-watchlist.json": {
       "repository": "cariothida/graf-launches-data",
       "ref": "main",
       "commitSha": "1f16dd903caea792788b5babb6aa7edfed6bcad0",
       "blobSha": "4fcccd24ac7639567b3205dd3d0f15acf23aa4e4",
-      "readAt": "2026-11-29T03:43:40Z",
-      "pinnedRereadAt": "2026-11-29T03:47:05Z",
+      "readAt": "2026-11-29T03:48:41.670Z",
       "prewrite": {
         "sha": "4fcccd24ac7639567b3205dd3d0f15acf23aa4e4",
         "readAt": "2026-11-29T03:47:40.607Z"
-      }
+      },
+      "readAtNote": "Exact completion time of final full-content reread; initial acquisition occurred earlier in run."
     },
     "RADAR-RESEARCH.md": {
       "repository": "cariothida/graf-launches-data",
       "ref": "main",
       "commitSha": "1f16dd903caea792788b5babb6aa7edfed6bcad0",
       "blobSha": "f6126eb9aaa4844e92083a9469e4d3fbe0d8f24e",
-      "readAt": "2026-11-29T03:43:40Z",
-      "pinnedRereadAt": "2026-11-29T03:47:05Z",
+      "readAt": "2026-11-29T03:48:41.620Z",
       "prewrite": {
         "sha": "f6126eb9aaa4844e92083a9469e4d3fbe0d8f24e",
         "readAt": "2026-11-29T03:47:40.181Z"
-      }
+      },
+      "readAtNote": "Exact completion time of final full-content reread; initial acquisition occurred earlier in run."
     },
     "launch-locations.json": {
       "repository": "cariothida/graf-launches-data",
       "ref": "main",
       "commitSha": "1f16dd903caea792788b5babb6aa7edfed6bcad0",
       "blobSha": "c707227c88260de08c1c67a5a1b3ce1d9972eabf",
-      "readAt": "2026-11-29T03:43:40Z",
-      "pinnedRereadAt": "2026-11-29T03:47:05Z",
+      "readAt": "2026-11-29T03:48:41.620Z",
       "prewrite": {
         "sha": "c707227c88260de08c1c67a5a1b3ce1d9972eabf",
         "readAt": "2026-11-29T03:47:40.196Z"
-      }
+      },
+      "readAtNote": "Exact completion time of final full-content reread; initial acquisition occurred earlier in run."
     }
   },
   "previousJournal": {
@@ -59,7 +59,7 @@
     "path": "research/2026-11-28-location-check-20261128T035619Z.json",
     "commitSha": "6c0339def1c9989284dfbadab0270a8750c88f9a",
     "blobSha": "f6273677f17502ae626d6898936b6707ed89387d",
-    "readAt": "2026-11-29T03:45:00Z"
+    "readAt": "2026-11-29T03:48:42.070Z"
   },
   "scope": "Geography research only; no launches, main geo, production, workflow, secrets or release-ref changes.",
   "reconciliation": {
@@ -3586,7 +3586,9 @@
     "testBlobSha": "9b30b544c7f780d29337a5a26d8f34bde9b94f8c",
     "resolveScriptUnavailable": true,
     "pr147Merged": false,
-    "pr147State": "open"
+    "pr147State": "open",
+    "prewriteRereadUnchanged": true,
+    "prewriteRereadAt": "2026-11-29T03:48:42.639Z"
   },
   "validation": {
     "boundaryTestsPassed": 13,
